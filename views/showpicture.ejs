@@ -1,0 +1,12 @@
+<html>
+    <center>
+        <form action="/student/edit_picture" method="post" enctype="multipart/form-data">
+            <input type="hidden"  value="<%=data.studentid%>"   name="studentid">
+        <h1><%=data.studentname%></h1>
+        <img src="/images/<%=data.picture%>" width="300"/><br><br>
+        <h3>Edit Picture:</h3>
+        <input type="file" name="picture" required><br><Br>
+            <input type="submit" value="Edit Picture">
+        </form>
+    </center>
+</html>

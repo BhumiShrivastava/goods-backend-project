@@ -1,0 +1,40 @@
+ .maincontainer{
+            width:100vw;
+            height:100vh;
+            background:#bdc3c7;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            flex-direction: row;
+        }
+        .box{
+            width : 50%;
+            height : auto;
+            background:#fff;
+            margin:3px;
+            border-radius: 12px;
+            padding: 10px;
+
+        }
+        .boxtable{
+            width : 80%;
+            height : auto;
+            background:#fff;
+            margin:3px;
+            border-radius: 10px;
+            padding: 12px;
+            color:#3d3d3d;font-family: 'Oswald'; font-size: 10px; font-weight: bolder;
+
+        }
+        .headstyle{
+        color:#3d3d3d;font-family: 'Oswald'; font-size: 24px; font-weight: bolder;
+    }
+    .centerstyle{
+        display: flex;
+        align-items: center;
+
+    }
+    .top{
+        margin:8px;
+    }
